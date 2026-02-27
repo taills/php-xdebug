@@ -8,7 +8,22 @@ This project is a Docker-based PHP development environment, integrated with Apac
 
 ## 使用
 
-执行`docker-compose up -d` 即可，`www`目录为web站点跟目录，`apache-config.conf`文件为额外apache站点配置，如伪静态配置之类的。
+启动
+```bash
+# 后台启动
+docker-compose up -d
+
+# 前台启动，方便看日志
+docker-compose up
+```
+停止
+
+```bash
+docker-compose down
+```
+
+- `www`目录为web站点跟目录
+- `apache-config.conf`文件为额外apache站点配置，如伪静态配置之类的。
 
 在php代码中打上断点
 
