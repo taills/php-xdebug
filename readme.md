@@ -36,3 +36,12 @@ docker-compose down
 浏览器访问 http://localhost:8082 就会触发断点
 
 ![断点](assets/readme/image-2.png)
+
+
+## 安装 php 扩展
+
+进入容器内执行`install-php-extensions`脚本，比如安装`gd`,默认的容器名为 `php-xdebug-php-xdebug-1`
+
+```bash
+docker exec -it php-xdebug-php-xdebug-1 install-php-extensions gd
+```
