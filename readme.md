@@ -1,0 +1,23 @@
+# PHP+Apache+Xdebug
+
+本项目是一个基于 Docker 的 PHP 开发环境，集成了 Apache 和 Xdebug，方便本地开发和调试。
+
+**english**
+
+This project is a Docker-based PHP development environment, integrated with Apache and Xdebug, making local development and debugging easier.
+
+## 使用
+
+执行`docker-compose up -d` 即可，`www`目录为web站点跟目录，`apache-config.conf`文件为额外apache站点配置，如伪静态配置之类的。
+
+在php代码中打上断点
+
+![breakpoint](assets/readme/image.png)
+
+启动vscode调试监听
+
+![vscode debug](assets/readme/image-1.png)
+
+浏览器访问 http://localhost:8082 就会触发断点
+
+![断点](assets/readme/image-2.png)

@@ -1,0 +1,13 @@
+services:
+  php-xdebug:
+    image: nil2026/php:8.2-apache-xdebug
+    environment:
+      - TZ=Asia/Hong_Kong
+    restart: unless-stopped
+    volumes:
+      - ./www:/var/www/html
+      - ./apache-config.conf:/etc/apache2/sites-available/000-default.conf
+    ports:
+      - 8082:80
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
